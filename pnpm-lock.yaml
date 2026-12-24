@@ -179,28 +179,28 @@ importers:
         version: 2.7.1(supports-color@8.1.1)(vite@6.4.6(@types/node@20.19.43)(sass@1.105.1)(yaml@2.9.1))
       '@myparcel-dev/eslint-config-esnext':
         specifier: ^1.4.0
-        version: 1.4.0(eslint@8.57.1(supports-color@8.1.1))
+        version: 1.4.2(eslint@8.57.1(supports-color@8.1.1))
       '@myparcel-dev/eslint-config-import':
         specifier: ^1.3.0
-        version: 1.3.0(@typescript-eslint/parser@5.62.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 1.3.2(@typescript-eslint/parser@5.62.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)
       '@myparcel-dev/eslint-config-node':
         specifier: ^1.4.0
-        version: 1.4.0(eslint@8.57.1(supports-color@8.1.1))
+        version: 1.4.2(eslint@8.57.1(supports-color@8.1.1))
       '@myparcel-dev/eslint-config-prettier':
         specifier: ^1.4.0
-        version: 1.4.1(eslint@8.57.1(supports-color@8.1.1))(prettier@2.8.8)
+        version: 1.5.0(eslint@8.57.1(supports-color@8.1.1))(prettier@2.8.8)
       '@myparcel-dev/eslint-config-prettier-typescript':
         specifier: ^1.4.0
-        version: 1.4.1(eslint@8.57.1(supports-color@8.1.1))(prettier@2.8.8)(supports-color@8.1.1)(typescript@5.9.3)
+        version: 1.4.3(eslint@8.57.1(supports-color@8.1.1))(prettier@2.8.8)(supports-color@8.1.1)(typescript@5.9.3)
       '@myparcel-dev/prettier-config':
         specifier: ^2.0.1
-        version: 2.0.3
+        version: 2.0.8
       '@myparcel-dev/semantic-release-config':
         specifier: ^8.1.0
-        version: 8.1.0(@visulima/yaml@1.0.0)(json5@2.2.3)(supports-color@8.1.1)(typescript@5.9.3)
+        version: 8.1.2(@visulima/yaml@1.0.0)(json5@2.2.3)(supports-color@8.1.1)(typescript@5.9.3)
       '@myparcel-dev/ts-utils':
         specifier: ^1.15.3
-        version: 1.15.3
+        version: 1.15.9
       '@semantic-release/git':
         specifier: ^10.0.1
         version: 10.0.1(semantic-release@25.0.9(supports-color@8.1.1)(typescript@5.9.3))(supports-color@8.1.1)
@@ -208,8 +208,8 @@ importers:
         specifier: ^6.0.3
         version: 6.0.4
       '@types/chrome':
-        specifier: ^0.0.279
-        version: 0.0.279
+        specifier: ^0.3.10
+        version: 0.3.10
       '@types/jest':
         specifier: ^29.5.14
         version: 29.5.14
@@ -943,57 +943,59 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@myparcel-dev/eslint-config-es6@1.4.0':
-    resolution: {integrity: sha512-qVM8QG8lYpmLFpi7lMjcL2Peki1FvxD83EOWv/7lDVyINqXnO8+g75mdMkVrHMmQBRh2j1xGPPHL+8GwUGm4zg==}
+  '@myparcel-dev/eslint-config-es6@1.4.2':
+    resolution: {integrity: sha512-9Ps6ts8MwaBQkV7MDrY88BawEVU1jMPYjtqwIJrhGzhzuBq5L9DiB9LQ0iy2c7BCwD7ZAca+UzMP48Xpqs2OsQ==}
     peerDependencies:
       eslint: 7 - 8
 
-  '@myparcel-dev/eslint-config-esnext@1.4.0':
-    resolution: {integrity: sha512-1hlq8ENBVKIbvlRgVusYYPC0teoJ5JE/y88Xj3LqJx4CIE7M5RBZGyeZ1vcQzSIX71KJMIQ05M8H+D2d4f1/kQ==}
+  '@myparcel-dev/eslint-config-esnext@1.4.2':
+    resolution: {integrity: sha512-AgqiF4Ad1b6WEpn4S2QWMI8zZf9W0cL5kEfwC4ZQVUbcySagwfrPuSukvDZ6tEyE7bwPIKfQ+92tCi4poNSHWw==}
     peerDependencies:
       eslint: 7 - 8
 
-  '@myparcel-dev/eslint-config-import@1.3.0':
-    resolution: {integrity: sha512-tr0SFqWUuBbu+Ysz6c5gEeH3Qx+UQRfiClQEQ9/gT7VCTxXENmkyRL3PrzN7vUl5huscrMxAxHjQGUvSU+2BTA==}
+  '@myparcel-dev/eslint-config-import@1.3.2':
+    resolution: {integrity: sha512-AUjNqGz4zGimE/4h+F/LTLJJLrB2vUZAaW73o4BDZR2qDJ/BqLyzezBSWomkft/SuLcLwzVdKL3vuZ7ug4+VbA==}
     peerDependencies:
       eslint: 7 - 8
 
-  '@myparcel-dev/eslint-config-node@1.4.0':
-    resolution: {integrity: sha512-UADV4QUlkCbV9/97v2wRL7gPc9MtUlm+YD1zl4vmL0MNXuUnamamiCUx1CeSqqbJGTs5zDWsauhnaAHbealWYg==}
+  '@myparcel-dev/eslint-config-node@1.4.2':
+    resolution: {integrity: sha512-BIKqoHtpbcl06rDaOHHtkMWhzHshCW4kzf8igh30Rlb3ulnaEfOsc0DQI24/wik/LShl4DQix3i90pMF/nVcMA==}
     peerDependencies:
       eslint: 7 - 8
 
-  '@myparcel-dev/eslint-config-prettier-typescript@1.4.1':
-    resolution: {integrity: sha512-TlVgP2bWxURPYkTR3y4eq4f/Zs9lUyVqnqEEGDp65omDHrHlAShQHnw6JZhJFeO3VdzBqfYcpXsfrwwZh85Llg==}
-    peerDependencies:
-      eslint: 7 - 8
-      prettier: '>= 2'
-
-  '@myparcel-dev/eslint-config-prettier@1.4.1':
-    resolution: {integrity: sha512-HniDl+0ggRoBa95f0ERg/c4PO9fRngmwzQjKNUzOaj+VghTAJuGhUmEXt4RUqfEHfYRMVW2AhqMo4OtyqToKfg==}
+  '@myparcel-dev/eslint-config-prettier-typescript@1.4.3':
+    resolution: {integrity: sha512-nVZXSHIJoA2vGPeqf1ZZoWvH9OIOD2zJbxmNzCGfcca3/8APm6LAiCDo9TCjvfByyIx5PK8WnxslqOjAWCi2iw==}
     peerDependencies:
       eslint: 7 - 8
       prettier: '>= 2'
 
-  '@myparcel-dev/eslint-config-typescript@1.4.0':
-    resolution: {integrity: sha512-d9P0Z8vsgqJZ98tslSN0cOnSezGwt8KMWAnWxNSkr6aKF5ThbxirwJLcSxWQj9YfohTGG7x7cweLneJvFg0qWQ==}
+  '@myparcel-dev/eslint-config-prettier@1.5.0':
+    resolution: {integrity: sha512-cGczNxwOsys7FuXm0k+4dor9ttF2/rzRU1o9KN0i4HXMkb3wzPEO1+N4wnqE4hMspckdn13Pwktny79q9uLMdw==}
+    peerDependencies:
+      eslint: 7 - 8
+      prettier: '>= 2'
+
+  '@myparcel-dev/eslint-config-typescript@1.4.2':
+    resolution: {integrity: sha512-r137z0/4gO1AEX9nBxoZdsTWm2h5tyw+0oFbTmJZvq4jXQTX3W0wVirUq616GvsSdD7GdTKwZRVjrVxS83VtAg==}
     peerDependencies:
       eslint: 7 - 8
 
-  '@myparcel-dev/eslint-config@1.4.0':
-    resolution: {integrity: sha512-XfhmyB/scRLnXqpjDFRINPubldccChackaz+nFIpj+Uco8MQkBDjmUV6AP4wwBHKzGT0O4XM0FELk8ubrEvSow==}
+  '@myparcel-dev/eslint-config@1.4.2':
+    resolution: {integrity: sha512-xvTEFhTqGC0yWXMElVCWO58h12jKv3OAsFBj6oC/ZpvKKJeHrNSI2m6gwddzfi6Msp+Lw/+9dkgw14DcAbgN6A==}
     peerDependencies:
       eslint: 7 - 8
 
-  '@myparcel-dev/prettier-config@2.0.3':
-    resolution: {integrity: sha512-Sr3SlngpnmR/LUj7Dm+Icns1FHwLjSa2MvqqUnOGIjcJDYrnZbkY3ZcQrtAHjqVSx+RmV8VhdMi4Qx3iQx5CYw==}
+  '@myparcel-dev/prettier-config@2.0.8':
+    resolution: {integrity: sha512-3DgDb/RhS72siSDWZHubxKFCyCJL+ceOVy+cL4W3UMPawRhMxJ+yyMpUjbRszjq17o+H7JmlY1sZ9n7IxMVj4w==}
+    engines: {node: '>=24.21'}
 
-  '@myparcel-dev/semantic-release-config@8.1.0':
-    resolution: {integrity: sha512-ZS7dtyH27NjfGiQF5Q7ZLgrRy/n00n9PUXAdwuAF6NNRyecdCBCJDVj4PBN/iuYauJvYzl4sVE7rkGZng+F3qA==}
-    engines: {node: ^24.21}
+  '@myparcel-dev/semantic-release-config@8.1.2':
+    resolution: {integrity: sha512-3UT8r8dog1rgfR6lG/qRzvhOCSS1xgamoKcGv3Rf/JOZebvRqDoqYJ0j2gHrwQCR3auaF93bTqz8Ys1BneFicA==}
+    engines: {node: '>=24.21'}
 
-  '@myparcel-dev/ts-utils@1.15.3':
-    resolution: {integrity: sha512-NpA6QHVJWDzrQ7wDpyuSZl4/5/9vQeK2sHRtjfVmL7cJuFPvCNAELNLzzfaxxIVZxSjH560N8gZpA3b+1PeOsw==}
+  '@myparcel-dev/ts-utils@1.15.9':
+    resolution: {integrity: sha512-xSHRJS8Sf+q4vMcc0XLeGF4kx1ORBz8/DkYhlv3n28b3RRYGKPSC9Zk22ysXtwLDiPE/VeBqBthnF2hb2oqKFw==}
+    engines: {node: '>=24.21'}
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     resolution: {integrity: sha512-oTXEIha4SsuXdTA4Iyskj0kpdx2yVXdhd75c2v3xGrHFfVMsbhTPZU/nMPL4sWKo4pBHm3aucLaqGlF696dTyQ==}
@@ -1428,17 +1430,11 @@ packages:
   '@types/babel__traverse@7.28.0':
     resolution: {integrity: sha512-8PvcXf70gTDZBgt9ptxJ8elBeBjcLOAcOtoO/mPJjtji1+CdGbHgm77om1GrsPxsiE+uXIpNSK64UYaIwQXd4Q==}
 
-  '@types/chrome@0.0.279':
-    resolution: {integrity: sha512-wl0IxQ2OQiMazPZM5LimHQ7Jwd72/O8UvvzyptplXT2S4eUqXH5C0n8S+v8PtKhyX89p0igCPpNy3Bwksyk57g==}
+  '@types/chrome@0.3.10':
+    resolution: {integrity: sha512-hDbSZEGS5M89m2NiUliZNYjaLE9f2cKuJnjlk3gVMwtvTNvPA3xm3K8t0Pa6V5X9xsrvqJz3A5lGqUdaccoslw==}
 
   '@types/estree@1.0.9':
     resolution: {integrity: sha512-GhdPgy1el4/ImP05X05Uw4cw2/M93BCUmnEvWZNStlCzEKME4Fkk+YpoA5OiHNQmoS7Cafb8Xa3Pya8m1Qrzeg==}
-
-  '@types/filesystem@0.0.36':
-    resolution: {integrity: sha512-vPDXOZuannb9FZdxgHnqSwAG/jvdGM8Wq+6N4D/d80z+D4HWH+bItqsZaVRQykAn6WEVeEkLm2oQigyHtgb0RA==}
-
-  '@types/filewriter@0.0.33':
-    resolution: {integrity: sha512-xFU8ZXTw4gd358lb2jw25nxY9QAgqn2+bKKjKOYfNCzN4DKCFetK7sPtrlpg66Ywe3vWY9FNxprZawAh9wfJ3g==}
 
   '@types/graceful-fs@4.1.9':
     resolution: {integrity: sha512-olP3sd1qOEe5dXTSaFvQG+02VdRXcdytWLAZsAq1PecU8uqQAhkrnbli7DagjtXKW/Bl7YJbUsa8MPcuc8LHEQ==}
@@ -5579,17 +5575,17 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@myparcel-dev/eslint-config-es6@1.4.0(eslint@8.57.1(supports-color@8.1.1))':
+  '@myparcel-dev/eslint-config-es6@1.4.2(eslint@8.57.1(supports-color@8.1.1))':
     dependencies:
-      '@myparcel-dev/eslint-config': 1.4.0(eslint@8.57.1(supports-color@8.1.1))
+      '@myparcel-dev/eslint-config': 1.4.2(eslint@8.57.1(supports-color@8.1.1))
       eslint: 8.57.1(supports-color@8.1.1)
 
-  '@myparcel-dev/eslint-config-esnext@1.4.0(eslint@8.57.1(supports-color@8.1.1))':
+  '@myparcel-dev/eslint-config-esnext@1.4.2(eslint@8.57.1(supports-color@8.1.1))':
     dependencies:
-      '@myparcel-dev/eslint-config-es6': 1.4.0(eslint@8.57.1(supports-color@8.1.1))
+      '@myparcel-dev/eslint-config-es6': 1.4.2(eslint@8.57.1(supports-color@8.1.1))
       eslint: 8.57.1(supports-color@8.1.1)
 
-  '@myparcel-dev/eslint-config-import@1.3.0(@typescript-eslint/parser@5.62.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@myparcel-dev/eslint-config-import@1.3.2(@typescript-eslint/parser@5.62.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       eslint: 8.57.1(supports-color@8.1.1)
       eslint-plugin-i: 2.29.1(@typescript-eslint/parser@5.62.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)
@@ -5600,32 +5596,32 @@ snapshots:
       - eslint-import-resolver-webpack
       - supports-color
 
-  '@myparcel-dev/eslint-config-node@1.4.0(eslint@8.57.1(supports-color@8.1.1))':
+  '@myparcel-dev/eslint-config-node@1.4.2(eslint@8.57.1(supports-color@8.1.1))':
     dependencies:
-      '@myparcel-dev/eslint-config': 1.4.0(eslint@8.57.1(supports-color@8.1.1))
+      '@myparcel-dev/eslint-config': 1.4.2(eslint@8.57.1(supports-color@8.1.1))
       eslint: 8.57.1(supports-color@8.1.1)
 
-  '@myparcel-dev/eslint-config-prettier-typescript@1.4.1(eslint@8.57.1(supports-color@8.1.1))(prettier@2.8.8)(supports-color@8.1.1)(typescript@5.9.3)':
+  '@myparcel-dev/eslint-config-prettier-typescript@1.4.3(eslint@8.57.1(supports-color@8.1.1))(prettier@2.8.8)(supports-color@8.1.1)(typescript@5.9.3)':
     dependencies:
-      '@myparcel-dev/eslint-config-prettier': 1.4.1(eslint@8.57.1(supports-color@8.1.1))(prettier@2.8.8)
-      '@myparcel-dev/eslint-config-typescript': 1.4.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
+      '@myparcel-dev/eslint-config-prettier': 1.5.0(eslint@8.57.1(supports-color@8.1.1))(prettier@2.8.8)
+      '@myparcel-dev/eslint-config-typescript': 1.4.2(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
       eslint: 8.57.1(supports-color@8.1.1)
       prettier: 2.8.8
     transitivePeerDependencies:
       - supports-color
       - typescript
 
-  '@myparcel-dev/eslint-config-prettier@1.4.1(eslint@8.57.1(supports-color@8.1.1))(prettier@2.8.8)':
+  '@myparcel-dev/eslint-config-prettier@1.5.0(eslint@8.57.1(supports-color@8.1.1))(prettier@2.8.8)':
     dependencies:
       eslint: 8.57.1(supports-color@8.1.1)
       eslint-config-prettier: 8.10.2(eslint@8.57.1(supports-color@8.1.1))
       eslint-plugin-prettier: 4.2.5(eslint-config-prettier@8.10.2(eslint@8.57.1(supports-color@8.1.1)))(eslint@8.57.1(supports-color@8.1.1))(prettier@2.8.8)
       prettier: 2.8.8
 
-  '@myparcel-dev/eslint-config-typescript@1.4.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)':
+  '@myparcel-dev/eslint-config-typescript@1.4.2(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)':
     dependencies:
-      '@myparcel-dev/eslint-config-es6': 1.4.0(eslint@8.57.1(supports-color@8.1.1))
-      '@myparcel-dev/eslint-config-esnext': 1.4.0(eslint@8.57.1(supports-color@8.1.1))
+      '@myparcel-dev/eslint-config-es6': 1.4.2(eslint@8.57.1(supports-color@8.1.1))
+      '@myparcel-dev/eslint-config-esnext': 1.4.2(eslint@8.57.1(supports-color@8.1.1))
       '@typescript-eslint/eslint-plugin': 5.62.0(@typescript-eslint/parser@5.62.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
       '@typescript-eslint/parser': 5.62.0(eslint@8.57.1(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
       eslint: 8.57.1(supports-color@8.1.1)
@@ -5633,13 +5629,13 @@ snapshots:
       - supports-color
       - typescript
 
-  '@myparcel-dev/eslint-config@1.4.0(eslint@8.57.1(supports-color@8.1.1))':
+  '@myparcel-dev/eslint-config@1.4.2(eslint@8.57.1(supports-color@8.1.1))':
     dependencies:
       eslint: 8.57.1(supports-color@8.1.1)
 
-  '@myparcel-dev/prettier-config@2.0.3': {}
+  '@myparcel-dev/prettier-config@2.0.8': {}
 
-  '@myparcel-dev/semantic-release-config@8.1.0(@visulima/yaml@1.0.0)(json5@2.2.3)(supports-color@8.1.1)(typescript@5.9.3)':
+  '@myparcel-dev/semantic-release-config@8.1.2(@visulima/yaml@1.0.0)(json5@2.2.3)(supports-color@8.1.1)(typescript@5.9.3)':
     dependencies:
       '@anolilab/semantic-release-pnpm': 8.1.37(@visulima/yaml@1.0.0)(json5@2.2.3)(supports-color@8.1.1)
       '@iwavesmedia/semantic-release-composer': 1.1.1
@@ -5660,7 +5656,7 @@ snapshots:
       - supports-color
       - typescript
 
-  '@myparcel-dev/ts-utils@1.15.3': {}
+  '@myparcel-dev/ts-utils@1.15.9': {}
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     optional: true
@@ -6082,18 +6078,11 @@ snapshots:
     dependencies:
       '@babel/types': 7.29.8
 
-  '@types/chrome@0.0.279':
+  '@types/chrome@0.3.10':
     dependencies:
-      '@types/filesystem': 0.0.36
       '@types/har-format': 1.2.16
 
   '@types/estree@1.0.9': {}
-
-  '@types/filesystem@0.0.36':
-    dependencies:
-      '@types/filewriter': 0.0.33
-
-  '@types/filewriter@0.0.33': {}
 
   '@types/graceful-fs@4.1.9':
     dependencies:
